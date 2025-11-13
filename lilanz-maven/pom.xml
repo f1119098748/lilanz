@@ -8,7 +8,7 @@
     <version>1.0</version>
     <properties>
         <spring-cloud.version>Finchley.RELEASE</spring-cloud.version>
-        <okhttp.version>3.10.0</okhttp.version>
+        <okhttp.version>4.9.2</okhttp.version>
     </properties>
     <parent>
         <groupId>org.springframework.boot</groupId>
